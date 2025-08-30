@@ -1,0 +1,6 @@
+.venv/
+faiss_index/
+data/
+__pycache__/
+.env
+.streamlit/

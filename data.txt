@@ -1,0 +1,3 @@
+Retrieval-Augmented Generation (RAG) is a technique that improves the accuracy and factual correctness of language models by combining document retrieval with text generation.
+
+SmartRAG is an application that allows users to query domain-specific knowledge bases using local LLMs and FAISS indexes. It uses LangChain, HuggingFace, and FastAPI.
